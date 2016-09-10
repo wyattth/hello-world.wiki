@@ -1,0 +1,1 @@
+A cat has four legs, just like a [[Dog]].
